@@ -59,7 +59,7 @@ const MenuBar = ({ closeMenu }) => {
         </p>
 
         <NavLink
-          to="/growth"
+          to="/growth/new"
           onClick={closeMenu}
           className={({ isActive }) =>
             `${base} ${isActive ? active : idle}`
